@@ -1,0 +1,3 @@
+muon_norm	conv_norm	prompt_norm	delta_cr	absorption	dom_efficiency	hadronicinteraction	holeicep0	holeicep1	scattering	selfveto	astro_norm	astro_index1	astro_index2	astro_logEbreak	-2lnL	fit_status
+1.16387e+00	1.54330e+00	8.22238e-01	2.52153e-02	9.86148e-01	9.12744e-01	9.99982e-01	-1.28198e+00	-1.32454e-02	9.64152e-01	5.18212e+01	1.90000e+00	3.30000e+00	2.60912e+00	3.59077e+00	1.16483e+02	0
+1.17003e+00	1.58323e+00	1.92218e-01	1.10201e-02	9.97085e-01	8.96226e-01	9.99975e-01	-1.19695e+00	2.02997e-03	9.64400e-01	2.54338e+02	2.10000e+00	3.30000e+00	2.58540e+00	3.56097e+00	1.17363e+02	4
